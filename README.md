@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GatePass — Visitor Management Landing Page
 
 A high-conversion, Proxyclick-inspired landing page for a Visitor Management & Gate Pass System.
@@ -124,3 +125,7 @@ Dark mode uses Tailwind's `class` strategy and is seeded from `localStorage`.
 - **Vite 5** — fast dev server and bundler
 - **lucide-react** — icon library
 - **Inter** (Google Fonts) — typography
+=======
+# Smart-Visitor-Management-System
+A secure Visitor Management and Gate Pass System built with React, Express.js, and MongoDB. It enables visitor pre-registration, host approval, QR-based gate passes, badge issuance, entry/exit tracking, RBAC, JWT authentication, and administrative audit reports.
+>>>>>>> e3b0e51cdeae0c5805f45b6ac98dc1e17a4d11d8
